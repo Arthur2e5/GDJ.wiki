@@ -5,4 +5,10 @@ Gdipp Info
 ----------
 
 * [[gdipp]]
-* [[How To Upgrade]]
+* [[gdipp:README]]
+* [[gdipp:ChangeLog]]
+* [[gdipp:How To Build]]
+* [[gdipp:How To Upgrade]]
+* [[gdipp:Known Issues]]
+* [[gdipp:Updates]]
+* [[gdipp:Settings]]
